@@ -140,7 +140,7 @@ setup(
     ],
     python_requires=">=3.10",
     install_requires=[
-        "seleniumbase[mcp]>=4.59.1",
+        "seleniumbase[mcp]>=4.59.2",
         "mcp[cli]>=2.3.0,<3.0.0",
     ],
     extras_require={
