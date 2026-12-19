@@ -70,7 +70,7 @@ if sys.argv[-1] == "publish":
 
 setup(
     name="seleniumbase-mcp",
-    version="1.9.3",
+    version="1.9.4",
     description="MCP servers exposing SeleniumBase as tools for MCP clients.",
     long_description=long_description,
     long_description_content_type="text/markdown",
@@ -140,8 +140,9 @@ setup(
     ],
     python_requires=">=3.10",
     install_requires=[
-        "seleniumbase[mcp]>=4.60.3",
-        "mcp[cli]>=2.3.0,<3.0.0",
+        "seleniumbase[mcp]>=4.60.4",
+        'mcp[cli]>=2.3.0,<3.0.0;python_version=="3.10"',
+        'mcp[cli]>=2.4.0,<3.0.0;python_version>="3.11"',
     ],
     extras_require={
         "deploy": [
@@ -149,10 +150,10 @@ setup(
             "twine>=7.0.0",
         ],
         "uv": [
-            "uv>=0.13.17",
+            "uv>=0.14.0",
         ],
         "dev": [
-            "uv>=0.13.17",
+            "uv>=0.14.0",
         ],
     },
     entry_points={
